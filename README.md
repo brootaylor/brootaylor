@@ -16,6 +16,7 @@ Here's a bit more [about me](https://brootaylor.com/about).
 - ["Ai" Bot Blocker](https://gist.github.com/brootaylor/cac258aca4a68746ba99036d7a4e808b) - Netlify Edge Function to block AI crawlers.
 - [Lockfile Denylist Scanner](https://gist.github.com/brootaylor/72388c711cfb3b610dde23cacd63e5ca) - Node scripts that guard an npm project against known compromised packages.
 - [Service Worker](https://gist.github.com/brootaylor/c039f2413874d6b0c399038d6aeaa5cb) - Two versions. One written as a Nunjucks template and the other in vanilla JS.
+- [CSP Checker](https://gist.github.com/brootaylor/7c8bbfa02ad1a159d43492b2eb50c66f) - Paste into the browser console to test a page's Content Security Policy, or run it automatically with something like Playwright.
 
 ## ⚡️ Latest posts on [my blog](https://brootaylor.com/)
 
